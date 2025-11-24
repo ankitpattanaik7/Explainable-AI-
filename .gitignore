@@ -1,0 +1,33 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+
+# Data and model artifacts
+*.joblib
+*.pkl
+heart.csv
+
+# IDEs and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Docker
+docker-compose.override.yml
+
+# Logs
+*.log
+
+# Streamlit
+.streamlit/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
